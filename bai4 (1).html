@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Quản lý sách theo mức độ yêu thích của người mượn</h1>
+    <script>
+    const nameBook = prompt("Nhập tên sách:");
+    const name = prompt("Tên người mượn:");
+    const level = +prompt(" Mức độ yêu thích (hãy chọn từ 1-5)");
+    if(level == "5" || level == "4"){
+        console.log("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!");
+        
+    }else if (level == "3"){
+        console.log("Sách này khá ổn, có thể mượn");
+        
+    }else{
+        console.log("Sách này bạn có thể cân nhắc mượn lại sau");
+        
+    }
+    </script>
+</body>
+</html>

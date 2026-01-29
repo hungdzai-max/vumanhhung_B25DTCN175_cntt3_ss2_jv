@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Quản lý sách theo thể loại trong thư viện</h1>
+    <script>
+        const nameBook = prompt("Nhập tên sách:")
+        const category = prompt("Nhập vào thể loại sách:");
+        const status = prompt("Tình trạng sách (1: có sẵn, 0: Đã mượn):");
+        
+        console.log(`---Thông tin sách: ${nameBook}---`);
+        if(category === "Khoa học" || category === "lịch sử"){
+            if(scondition =="1"){
+                console.log("Sách này có sẵn trong thư viện");
+                
+            }else{
+                console.log("Sách này đã được mượn");
+                
+            }
+
+        }else if(category ==="văn học" || category ==="truyện"){
+            console.log("Sách này có thể đọc giải trí");
+            
+        }else{
+            console.log("Thể loại này hiện chưa có");
+            
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Quản lý sách theo trạng thái và năm xuất bản</h1>
+    <script>
+    const bookName = prompt("Nhập tên sách:");
+    const status = prompt("Nhập trạng thái (có sẵn / đã mượn):").toLowerCase().trim();
+    const publishYear = parseInt(prompt("Nhập năm xuất bản:"));
+    const currentYear = new Date().getFullYear();
+    const yearOld = currentYear - publishYear;
+    console.log(`--- Kết quả kiểm tra: ${bookName} ---`);
+
+    if ( status === "có sẵn") {
+        if (yearOld <= 5) {
+            console.log("Sách này mới và có sẵn để mượn.");
+        } else {
+            console.log("Sách này có sẵn nhưng đã lâu năm.");
+            }
+    } else if (status === "đã mượn") {
+        if (yearOld <= 10) {
+            console.log("Sách này đã mượn nhưng khá mới, có thể mượn lại sau.");
+        } else {
+            console.log("Sách này đã mượn và khá cũ.");
+        }
+    } else {
+        console.log("Trạng thái sách không hợp lệ (Vui lòng nhập 'có sẵn' hoặc 'đã mượn').");
+        }
+    </script>
+</body>
+</html>
